@@ -1,0 +1,6 @@
+Name: SAIKI FAITH OJO
+Matric Number:22CH032058
+Machine Learning Algorithm Used: Linear Regression
+Model Persistence Method: Pickle
+Live URL: https://houseprice-project-n1ea.onrender.com/
+GitHub Repository: https://github.com/Ijehchukwuka/HousePrice_Project_IjehChukwukanmaduStephen_22CH032020
